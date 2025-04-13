@@ -4,8 +4,9 @@ Welcome to the wotlk-3.3.5-addons-enhancements wiki!
 How to install?
 
 Make sure you have 7Zip or another program that can extract 7z files
-Click "Code"
-Click "Download Zip"
+
+* Click "Code"
+* Click "Download Zip"
 
 ![image](https://github.com/user-attachments/assets/d9f26fbd-addb-4e20-b126-f44afe1b94f6)
 
